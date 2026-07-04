@@ -1,0 +1,6 @@
+Flask==3.0.3
+pandas==2.2.2
+numpy==2.5.0
+scikit-learn==1.8.0
+Sastrawi==1.0.1
+gunicorn==22.0.0
